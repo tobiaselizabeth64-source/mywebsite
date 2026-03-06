@@ -1,0 +1,114 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:green;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#4CAF50;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+.services{
+padding:40px;
+text-align:center;
+background:#f4f4f4;
+}
+
+.service-box{
+display:inline-block;
+width:250px;
+background:white;
+padding:20px;
+margin:15px;
+border-radius:5px;
+box-shadow:0 0 5px gray;
+}
+
+.service-box h3{
+color:green;
+}
+
+.service-box p{
+font-size:16px;
+}
+
+.about{
+padding:40px;
+background:white;
+text-align:center;
+}
+
+.about h2{
+color:green;
+margin-top:20px;
+}
+
+.about p{
+font-size:18px;
+line-height:1.6;
+width:70%;
+margin:auto;
+}
+.contact{
+padding:40px;
+text-align:center;
+background:white;
+}
+
+.contact form{
+width:400px;
+margin:auto;
+}
+
+.contact input,
+.contact textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+.contact button{
+background:green;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:darkgreen;
+}s
+
+
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+}
